@@ -1,0 +1,18 @@
+<web-app xmlns="http://java.sun.com/xml/ns/javaee" version="2.5">
+    <servlet>
+        <servlet-name>Greetings</servlet-name>
+        <servlet-class>by.vadarod.nikolayuk_v.HelloServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>Greetings</servlet-name>
+        <url-pattern>/hello</url-pattern>
+    </servlet-mapping>
+    <filter>
+        <filter-name>anyway</filter-name>
+        <filter-class>by.vadarod.nikolayuk_v.HelloFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>anyway</filter-name>
+        <servlet-name>Greetings</servlet-name>
+    </filter-mapping>
+</web-app>
